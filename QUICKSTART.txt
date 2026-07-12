@@ -1,0 +1,97 @@
+================================================================================
+  SMART DIGITAL LEDGER - QUICK START REFERENCE
+================================================================================
+
+PROJECT LOCATION:
+  C:\Users\menen\OneDrive\Desktop\Smart-Ledger\Smart-Ledger
+
+INSTALLATION (DO THIS FIRST):
+  1. Open Terminal/Command Prompt
+  2. Navigate to project: cd Desktop\Smart-Ledger\Smart-Ledger
+  3. Create virtual env: python -m venv venv
+  4. Activate it: venv\Scripts\activate
+  5. Install: pip install -r requirements.txt
+
+RUNNING THE APPLICATION:
+
+  Option 1 - EASIEST (Windows only):
+    Just double-click: run.bat
+
+  Option 2 - Python (Cross-platform):
+    python run.py
+
+  Option 3 - Manual:
+    Terminal 1: python -m uvicorn api.main:app --reload
+    Terminal 2: streamlit run app.py
+
+AFTER STARTUP, OPEN THESE IN YOUR BROWSER:
+  • Frontend: http://localhost:8501 ← START HERE!
+  • API Docs: http://127.0.0.1:8000/docs (for testing endpoints)
+  • Health: http://127.0.0.1:8000/health
+
+IMPORTANT:
+  ✓ Keep BOTH terminal windows open while using the app
+  ✓ Backend (API) must run in Terminal 1
+  ✓ Frontend (Streamlit) runs in Terminal 2
+  ✓ Database auto-creates in data/ledger.db
+
+QUICK TEST:
+  1. Go to "👥 Customer Management" → Add Customer
+  2. Go to "💰 Sales Entry" → Create a sale
+  3. Go to "🏠 Dashboard" → See your data!
+  4. Go to "📊 Sales History" → Download Excel
+
+TROUBLESHOOTING:
+
+  API Connection Failed?
+    → Make sure backend is running in Terminal 1
+
+  Port Already in Use?
+    → python -m uvicorn api.main:app --reload --port 8001
+
+  Database Error?
+    → Delete data/ledger.db and restart API
+
+  Module Not Found?
+    → pip install -r requirements.txt --force-reinstall
+
+DOCUMENTATION:
+  • README.md - Full documentation
+  • SETUP_GUIDE.md - Detailed setup instructions
+  • API_REFERENCE.md - All API endpoints explained
+  • PROJECT_SUMMARY.md - Project overview
+
+KEY FEATURES:
+  ✓ Automatic calculation: Weight × Rate = Total Amount
+  ✓ Customer management with history
+  ✓ Real-time dashboard analytics
+  ✓ Export to Excel
+  ✓ Daily/Monthly reports
+  ✓ Top customers analysis
+  ✓ Beautiful UI
+
+EXAMPLE CALCULATION:
+  Weight: 35.40 kg
+  Rate: ₹135 per kg
+  Total: 35.40 × 135 = ₹4,779.00 (auto-calculated!)
+
+PROJECT STRUCTURE:
+  smart-ledger/
+  ├── api/                  # Backend (FastAPI)
+  ├── data/                 # Database (SQLite)
+  ├── app.py               # Frontend (Streamlit)
+  ├── requirements.txt     # Dependencies
+  └── [Documentation files]
+
+TECH STACK:
+  • Backend: FastAPI + SQLAlchemy + Pydantic
+  • Frontend: Streamlit
+  • Database: SQLite
+  • Language: Python 3.8+
+
+FIRST TIME SETUP TAKES: ~5-10 minutes
+RUNNING AFTERWARDS: Just click run.bat or run python run.py
+
+================================================================================
+                    YOU'RE ALL SET! HAPPY LEDGERING! 📚✨
+================================================================================
